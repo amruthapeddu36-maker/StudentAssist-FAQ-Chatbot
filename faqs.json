@@ -1,0 +1,111 @@
+
+[
+    {
+        "question": "What courses are available?",
+        "variations": [
+            "Which courses can I study?",
+            "What programs do you offer?",
+            "Tell me about available courses"
+        ],
+        "answer": "We offer undergraduate programs in Computer Science, Information Technology, Electronics, Mechanical Engineering, Civil Engineering and other disciplines."
+    },
+    {
+        "question": "How can I apply for admission?",
+        "variations": [
+            "How do I get admission?",
+            "What is the admission process?",
+            "How to join the college?"
+        ],
+        "answer": "You can apply for admission through the college admission portal. Complete the application form, upload the required documents and follow the admission instructions."
+    },
+    {
+        "question": "What are the college office hours?",
+        "variations": [
+            "When is the office open?",
+            "What time does the college open?",
+            "Tell me the working hours"
+        ],
+        "answer": "The general office hours are 9:00 AM to 5:00 PM, Monday to Saturday. Please check the official college notice for holidays and special timings."
+    },
+    {
+        "question": "What documents are required for admission?",
+        "variations": [
+            "Which certificates do I need?",
+            "Documents needed to join college",
+            "What should I submit for admission?"
+        ],
+        "answer": "Commonly required documents include academic marksheets, transfer certificate, identification proof, passport-size photographs and other documents specified by the admission office."
+    },
+    {
+        "question": "Are scholarships available?",
+        "variations": [
+            "Can I get a scholarship?",
+            "Does the college provide financial aid?",
+            "How can I apply for scholarships?"
+        ],
+        "answer": "Scholarships may be available based on merit, eligibility and government schemes. Contact the scholarship office for current opportunities and application details."
+    },
+    {
+        "question": "Is hostel accommodation available?",
+        "variations": [
+            "Does the college have a hostel?",
+            "Where can students stay?",
+            "Are hostel facilities provided?"
+        ],
+        "answer": "Hostel accommodation may be available for students. Contact the hostel administration to know about availability, fees, facilities and application procedures."
+    },
+    {
+        "question": "Does the college provide placement assistance?",
+        "variations": [
+            "Are placements available?",
+            "Can students get jobs through campus?",
+            "Tell me about placement opportunities"
+        ],
+        "answer": "The placement department helps students prepare for recruitment through career guidance, skill development, aptitude training and placement drives."
+    },
+    {
+        "question": "Is there a library on campus?",
+        "variations": [
+            "Does the college have a library?",
+            "Where can I borrow books?",
+            "Tell me about library facilities"
+        ],
+        "answer": "Yes, the campus library provides access to textbooks, reference materials, journals and study resources. Students can check library timings and borrowing rules at the library desk."
+    },
+    {
+        "question": "How can I contact the college?",
+        "variations": [
+            "What is the college contact information?",
+            "How do I reach the administration?",
+            "Give me contact details"
+        ],
+        "answer": "You can contact the college through its official website, administration office or published contact information."
+    },
+    {
+        "question": "Are extracurricular activities available?",
+        "variations": [
+            "What clubs are available?",
+            "Can students participate in events?",
+            "Are there sports and cultural activities?"
+        ],
+        "answer": "Students can explore extracurricular activities such as sports, cultural events, technical clubs, workshops and student communities, depending on campus availability."
+    },
+    {
+        "question": "What is the attendance requirement?",
+        "variations": [
+            "How much attendance is compulsory?",
+            "What is the minimum attendance?",
+            "How many classes should I attend?"
+        ],
+        "answer": "Attendance requirements depend on the institution's academic regulations. Please refer to your college handbook or contact the academic office for the official percentage."
+    },
+    {
+        "question": "How can I reset my student portal password?",
+        "variations": [
+            "I forgot my login password",
+            "How do I change my portal password?",
+            "I cannot log into my student account"
+        ],
+        "answer": "Use the Forgot Password option on the student portal. Follow the instructions to reset your password. If you still face problems, contact the technical support team."
+    }
+]
